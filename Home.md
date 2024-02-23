@@ -7,7 +7,7 @@
 
  ## Let's understand each Charsets : 
  
- 1.UTF-8 :  
+ 1.UTF-8 : 
             UTF-8 (8-bit Unicode Transformation Format) is a variable-width character encoding capable of encoding all 1,112,064 valid character 
             code points in Unicode. It is widely used in web pages and as the default charset in many systems because of its efficiency and 
             compatibility with ASCII.
