@@ -23,19 +23,16 @@
             common symbols. It's a subset of ISO-8859-1.
 
  4.ISO-8859-1 : 
-
             ISO-8859-1 is a single-byte encoding that can represent the first 256 Unicode characters. It's primarily used for Western 
             European languages.
 
 
  5.UTF-16BE and UTF-16LE: 
-
                   These are variations of UTF-16 where the byte order is explicitly defined. "BE" stands for big-endian, where the most 
                   significant byte comes first, and "LE" stands for little-endian, where the least significant byte comes first.
 
 
  6.UTF-32: 
-
            UTF-32 (32-bit Unicode Transformation Format) is a fixed-width encoding where each character is represented by a 32-bit code unit. It's 
            not as commonly used as UTF-8 or UTF-16 due to its larger size.
 
