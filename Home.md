@@ -8,20 +8,17 @@
  ## Let's understand each Charsets : 
  
  1.UTF-8 : 
-
             UTF-8 (8-bit Unicode Transformation Format) is a variable-width character encoding capable of encoding all 1,112,064 valid character 
             code points in Unicode. It is widely used in web pages and as the default charset in many systems because of its efficiency and 
             compatibility with ASCII.
 
 
  2.UTF-16 :
-
             UTF-16 (16-bit Unicode Transformation Format) is another variable-width character encoding that represents Unicode characters using 16- 
             bit code units. It's commonly used in Java internally for representing strings.
 
 
  3.US-ASCII :
-
             US-ASCII (American Standard Code for Information Interchange) is a 7-bit character set that represents English characters and some 
             common symbols. It's a subset of ISO-8859-1.
 
